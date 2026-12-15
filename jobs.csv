@@ -1,88 +1,77 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
-AI Engineer – Agentic AI,Full-time,"► University degree in
-Computer Science, Data Science, Artificial Intelligence, Software Engineering
-or a related technical field (M.Sc. preferred)
+Senior / Medior Fullstack (Java) Developer,Full-time,"► Bachelor's or Master's degree in Business Informatics, Information Technology, Computer Science, Mathematics or a related field, or equivalent professional experience
 ►
-3–5 years of professional experience
-in AI Engineering, Software Engineering, Data Science or a related field, with a strong focus on developing and deploying AI-powered applications
-► Strong expertise in
-AI Engineering and agentic AI architectures
-, with experience in designing modular, reusable and scalable enterprise AI systems
-► Strong expertise in agent frameworks such as
-PydanticAI, LangChain or OpenAI Agents SDK
-► Strong knowledge of the
-Model Context Protocol (MCP)
-, including MCP servers, tools, resources, prompts and MCP Apps
-► Excellent Python and software engineering skills, including Clean Code principles, design patterns and modern engineering best practices
-► Solid understanding of enterprise architectures, including authentication, authorization, networking, security and integration patterns
-► Practical experience with
-LLMOps and the complete AI application lifecycle
-, including development, testing, evaluation, monitoring (e.g. Langfuse), deployment and continuous optimization
-► Experience with cloud-based AI solutions, preferably
-Microsoft Azure
-, including Docker, CI/CD pipelines and automated deployments
-► Proficiency in AI-assisted software development, leveraging modern AI coding assistants to increase productivity and accelerate delivery
-► Independent, proactive and quality-driven working style with a strong sense of ownership and a customer-centric mindset
-► Agile, analytical and solution-oriented approach, with a passion for innovation and modern software engineering
+At least 2 years of professional experience in web application development
+, with the position level determined by your experience and technical expertise:
+Medior:
+Typically 2–5 years of relevant professional experience
+Senior:
+Typically 5+ years of relevant professional experience, including experience in technical design, architectural decision-making or mentoring
+► Experience with
+Java and/or Kotlin, Spring Framework / Spring Boot, Spring Data and JPA / Hibernate
+► Knowledge of modern frontend frameworks such as
+Angular (TypeScript) or React
+► Knowledge of SQL and SQL extensions, such as PL/SQL or T-SQL
+► Experience with Docker and/or Kubernetes
+► Experience working with agile development methodologies
+► Strong analytical and logical thinking, combined with a systematic approach to problem-solving
+► Good communication and collaboration skills, with the ability to work effectively in a team
+► Proactive, flexible and goal-oriented mindset with a strong sense of ownership and a can-do attitude
 ►
-Fluent English language skills
-, both written and spoken, combined with excellent communication and presentation skills
+Intermediate English language skills
 What gives you further advantages:
-► Experience in Machine Learning or Data Science
-► Experience with Databricks",Mid-Senior Level,"Budapest, , Hungary",Business Development,2026-12-14,,"As an
-AI Engineer
-within our global, cross-functional Business Intelligence team (xBI), you will help shape the future of Finance and Controlling at Bosch by developing innovative, scalable AI-powered applications that optimize processes, improve efficiency and enable smarter ways of working across all Bosch divisions.
-As part of our AI Engineering chapter, you will design, develop and operate
-enterprise-grade AI solutions with a strong focus on agentic AI
-, combining emerging AI technologies with modern software engineering principles.
-Working closely with internal customers and international, cross-functional teams, you will take ownership of AI initiatives throughout their entire lifecycle, translating business requirements into secure, scalable and production-ready solutions.
+► Experience in operating and maintaining applications in production environments
+► Experience with NoSQL / NewSQL databases, such as MongoDB
+► Knowledge of UX principles and experience in designing intuitive user interfaces
+► German language skills",Mid-Senior Level,"Budapest, , Hungary",Information Technology,2026-12-15,,"We are looking for motivated
+Medior and Senior Fullstack Developers
+to join our international team and contribute to the development of innovative internal digital solutions that drive automation and support Bosch's long-term digitalization strategy.
+You will work with modern technologies, develop scalable web applications and explore innovative use cases involving
+agentic AI and intelligent automation
+.
+The position, responsibilities and expectations will be aligned with your professional experience and technical expertise. Whether you are an experienced developer ready to take architectural ownership or a medior developer looking to further develop your skills, we offer opportunities to make a meaningful impact.
+We are hiring multiple developers for this position.
 Your tasks:
-► Design, develop and operate
-enterprise-grade AI applications and agentic AI systems
-, ensuring scalability, modularity and reusability
-► Take end-to-end ownership of AI initiatives, from architecture and development to testing, deployment, evaluation and continuous optimization
-► Develop and integrate AI agents using modern agent frameworks and the
-Model Context Protocol (MCP)
-► Contribute to the development of our AI architecture and engineering standards, ensuring maintainability, security and seamless enterprise integration
-► Implement and continuously improve LLMOps practices, including AI application evaluation, monitoring and performance optimization
-► Collaborate with internal customers and international, cross-functional teams to translate business needs into production-ready AI solutions
-► Leverage
-AI-assisted software development tools
-to accelerate delivery while maintaining high engineering and code quality standards
-► Explore emerging AI technologies, challenge existing approaches and introduce innovative solutions that create measurable business value
-► Drive the transformation of Finance and Controlling through intelligent automation and scalable AI-powered applications
+► Design and develop modern, scalable, secure and high-performance web applications
+► Develop internal digital solutions that drive automation and digitalization, including innovative use cases involving agentic AI and intelligent automation
+► Implement and maintain backend solutions using
+Java and Spring Boot
+, as well as frontend applications using React, Angular or similar modern frameworks
+► Contribute to technical design and architectural decisions, with increasing ownership and responsibility depending on your experience level
+► Deploy and operate applications in containerized environments using
+Docker and Kubernetes
+on cloud platforms such as Microsoft Azure
+► Explore and integrate AI-enhanced development tools, from code copilots and automated testing to advanced automation frameworks, to improve productivity and innovation
+► Collaborate with team members, participate in code reviews and contribute to the continuous improvement of development practices and standards
+►
+For senior-level candidates:
+Take a leading role in architectural decisions, mentor less experienced developers and help establish technical standards and engineering best practices
 
-► University degree in
-Computer Science, Data Science, Artificial Intelligence, Software Engineering
-or a related technical field (M.Sc. preferred)
+► Bachelor's or Master's degree in Business Informatics, Information Technology, Computer Science, Mathematics or a related field, or equivalent professional experience
 ►
-3–5 years of professional experience
-in AI Engineering, Software Engineering, Data Science or a related field, with a strong focus on developing and deploying AI-powered applications
-► Strong expertise in
-AI Engineering and agentic AI architectures
-, with experience in designing modular, reusable and scalable enterprise AI systems
-► Strong expertise in agent frameworks such as
-PydanticAI, LangChain or OpenAI Agents SDK
-► Strong knowledge of the
-Model Context Protocol (MCP)
-, including MCP servers, tools, resources, prompts and MCP Apps
-► Excellent Python and software engineering skills, including Clean Code principles, design patterns and modern engineering best practices
-► Solid understanding of enterprise architectures, including authentication, authorization, networking, security and integration patterns
-► Practical experience with
-LLMOps and the complete AI application lifecycle
-, including development, testing, evaluation, monitoring (e.g. Langfuse), deployment and continuous optimization
-► Experience with cloud-based AI solutions, preferably
-Microsoft Azure
-, including Docker, CI/CD pipelines and automated deployments
-► Proficiency in AI-assisted software development, leveraging modern AI coding assistants to increase productivity and accelerate delivery
-► Independent, proactive and quality-driven working style with a strong sense of ownership and a customer-centric mindset
-► Agile, analytical and solution-oriented approach, with a passion for innovation and modern software engineering
+At least 2 years of professional experience in web application development
+, with the position level determined by your experience and technical expertise:
+Medior:
+Typically 2–5 years of relevant professional experience
+Senior:
+Typically 5+ years of relevant professional experience, including experience in technical design, architectural decision-making or mentoring
+► Experience with
+Java and/or Kotlin, Spring Framework / Spring Boot, Spring Data and JPA / Hibernate
+► Knowledge of modern frontend frameworks such as
+Angular (TypeScript) or React
+► Knowledge of SQL and SQL extensions, such as PL/SQL or T-SQL
+► Experience with Docker and/or Kubernetes
+► Experience working with agile development methodologies
+► Strong analytical and logical thinking, combined with a systematic approach to problem-solving
+► Good communication and collaboration skills, with the ability to work effectively in a team
+► Proactive, flexible and goal-oriented mindset with a strong sense of ownership and a can-do attitude
 ►
-Fluent English language skills
-, both written and spoken, combined with excellent communication and presentation skills
+Intermediate English language skills
 What gives you further advantages:
-► Experience in Machine Learning or Data Science
-► Experience with Databricks
+► Experience in operating and maintaining applications in production environments
+► Experience with NoSQL / NewSQL databases, such as MongoDB
+► Knowledge of UX principles and experience in designing intuitive user interfaces
+► German language skills
 
 Get to know our LikeABosch benefits.
 We would like to help you
@@ -132,7 +121,6 @@ loyalty
 with jubilee gift and extra jubilee
 holiday
 .
-Company Car
 You could join
 an
 INSPIRING
@@ -152,84 +140,10 @@ are also part of our everydays. We like to come together for a good summer party
 Are you ready to work
 LikeABosch
 ?
+Please be aware that this position might need to undergo Pre-Employment Screening after your consent. In this case you will be contacted by the recruiter individually. Please find further information with regards to Pre-Employment Screening within our data privacy notice.
 Please apply with your English CV!
 If you have any questions regarding the position or the application process, we encourage you to first visit our FAQ section
 [HERE]
 , where you may already find the answer you're looking for. If you still need assistance, please feel free to contact us at the following email address -
 hungary.talentacquisition@hu.bosch.com
-– We'd be happy to help. Please note that applications submitted via this email address cannot be accepted. To apply for the position, please use the “Apply now” button available in the job posting.",https://jobs.smartrecruiters.com/BoschGroup/744000166964789-ai-engineer-agentic-ai?oga=true,,Bosch Group,,Automotive,,,,,"At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: We grow together, we enjoy our work, and we inspire each other. Welcome to Bosch.",https://jobs.smartrecruiters.com/BoschGroup/744000166964789-ai-engineer-agentic-ai,,
-Termékmérnök | Product Planner,Full-time,"Műszaki vagy gazdasági területen szerzett egyetemi/főiskolai végzettség
-1–3 év releváns szakmai tapasztalat termelési környezetben – előnyt jelent
-Középfokú angol nyelvtudás
-Német nyelvtudás – előnyt jelent
-FMEA és Control Plan ismeret – előnyt jelent
-Koordinációban, projekt- vagy folyamatmenedzsmentben szerzett tapasztalat
-SAP ismeret – előnyt jelent
-Önálló, strukturált munkavégzés és jó kommunikációs készség",Associate,"Hatvan, , Hungary",Engineering,2026-12-14,,"Termékváltozások koordinálása és kezelése az osztályon belül, és társosztályokkal együttműködve (ECR, Concession)
-FMEA-k és Control Plan-ek karbantartása, aktualizálása
-Új termékek gyártásba történő felfuttatásának koordinálása
-Mintagyártások tervezése és koordinálása
-A mintagyártásokhoz szükséges alapanyagok és csomagolóanyagok biztosításának koordinálása a logisztikával együttműködve
-Az új termékek felfuttatása során felmerülő változások koordinálása és dokumentálása (ECR, Concession)
-Termékspecifikus paraméterek rögzítése és karbantartása a MES rendszerben
-Külső, és belső auditokon való részvétel, auditok koordinálása
-
-Műszaki vagy gazdasági területen szerzett egyetemi/főiskolai végzettség
-1–3 év releváns szakmai tapasztalat termelési környezetben – előnyt jelent
-Középfokú angol nyelvtudás
-Német nyelvtudás – előnyt jelent
-FMEA és Control Plan ismeret – előnyt jelent
-Koordinációban, projekt- vagy folyamatmenedzsmentben szerzett tapasztalat
-SAP ismeret – előnyt jelent
-Önálló, strukturált munkavégzés és jó kommunikációs készség
-
-Ismerd meg mit jelent a Work LikeABosch.
-GROW
-- Nálunk kibontakozhatsz.
-Anyagi biztonságot & elismerést biztosítunk:
-A versenyképes alapbéred évente felülvizsgáljuk, emellett teljesítmény-, hűség-, és ajánlási bónuszt is kínálunk.
-Támogatunk szakmai & karriercéljaid elérésében:
-Hiszünk az élethosszon át tartó fejlődésben, így folyamatos tanulási és fejlődési lehetőséget kínálunk a szakmai és személyes karrier céljaid eléréshez egyaránt.
-ENJOY
-– Velünk teljes életet élhetsz.
-Egyensúlyban tartunk:
-Rugalmas munkaidőben dolgozhatsz otthonról vagy modern, kényelmes irodáinkból egyaránt, emellett számos gyermekgondozási lehetőséget.
-Fontos vagy számunkra:
-Ingyenesen biztosított egészségügyi, jogi és pénzügyi tanácsadással, szűrővizsgálatokkal, valamint egyéb programokkal és előadásokkal támogatjuk mentális és fizikai egészséged megőrzését.
-Egyéb juttatásaink:
-Élvezheted számos munkavállalói kedvezményünk előnyeit, rugalmasan felhasználható, igényeidhez igazított éves cafeteria kereted, melyek mellett támogatjuk a home office-t, a bejárást, valamint telephelyi étkezésed is.
-INSPIRE –
-Inspiráló vállalati kultúránkhoz Te is büszkén tartozol majd.
-Hűek vagyunk az értékeinkhez:
-Dolgozz olyan kultúrában, amely értékeli a sokszínűséget, hisz az átláthatóságban és a fenntarthatóságban. Kapcsolódj be társadalmi felelősségvállalási programjainkba, mint például véradási kampányok és jótékonysági tevékenységek.
-Legnagyobb erősségünk a közösségünk:
-Részt vehetsz csapatépítőkön és olyan szórakoztató vállalati eseményeken, mint egy nyári piknik, karácsonyi vásár vagy családi nap, valamint csatlakozhatsz aktív belső közösségeinkhez, ahol további izgalmas programlehetőségek várnak.
-Csatlakozz és Work
-LikeABosch
-.
-Kérlek, az angol nyelvű önéletrajzoddal jelentkezz!
-Ha kérdésed vanna pozícióval vagy a jelentkezési folyamattal kapcsolatban, először nézd meg a GYIK (FAQ) részt
-[ITT]
-, mert lehet, hogy ott már megtalálod a választ. Ha nem találod, amit keresel, írj nekünk bizalommal az alábbi e-mail-címre -
-hungary.talentacquisition@hu.bosch.com
-– szívesen segítünk. Kérjük, vedd figyelembe, hogy ezen az e-mail-címen jelentkezéseket nem tudunk fogadni. A pozícióra kizárólag a hirdetésben található „Jelentkezés most” („Apply now”) gombra kattintva lehet jelentkezni.",https://jobs.smartrecruiters.com/BoschGroup/744000166937509-termekmernok-product-planner?oga=true,,Bosch Group,,Electrical And Electronic Manufacturing,,,,,"A Boschnál kiváló minőségű, lelkesedést kiváltó és az emberek életét gazdagabbá tevő technológiák és szolgáltatások kigondolásával formáljuk a jövőt. Sziklaszilárd ígéretet tettünk dolgozóinknak: együtt fejlődünk, élvezzük a munkánkat, és kölcsönösen inspiráljuk egymást. Üdvözlünk a Boschnál.
-Az 1998-ban alapított hatvani telephely a Bosch csoport gépjármű-elektronika részlegének legnagyobb gyártó központja a világon. A vállalat fő profilja a cégcsoport mobilitási megoldások üzletágának jövőbe mutató termékei közül a vezérlő elektronikák, szenzorok, radarok és kamerarendszerek sorozatgyártása. A hatvani stratégiai célja, hogy munkavállalói szakértelmének, valamint csúcstechnológiát képviselő gyártási megoldásainak folyamatos fejlesztésével az automatizált, balesetmentes és környezetbarát autózás jövőjében aktív szerepet vállaljon.",https://jobs.smartrecruiters.com/BoschGroup/744000166937509-termekmernok-product-planner,,
-Data Engineer,Full-time,,No Experience Required,Budapest,Computer and Network Security,2026-11-30,2027-03-14,"OPSWAT, a global leader in IT, OT, and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1, 700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life. The Position As a Data Engineeryou will own the data foundation the team runs on: dataset pipelines, labeling workflows, and data quality. Model quality is bottlenecked by data quality; this role removes that bottleneck. We've had a strong presence in Veszprém for over a decade, and we're now expanding into Budapest, this role is based in our newly opening Budapest office, right at the start of that growth. You Will Have the Opportunity to Build and maintain dataset ingestion, cleaning, and versioning pipelines (training, validation, and held-out evaluation sets)Design and operate labeling workflows, including quality control and inter-annotator agreement tracking Own dataset testing: coverage analysis, class balance, leakage detection, dataset documentation Manage dataset versioning and lineage so every model release traces back to exact training data Partner with data science and product engineering teams on data-sharing boundaries and formats What We Are Looking For 3+ years data engineering experience; strong Python and SQLExperience with data versioning tools (DVC, Lake FS, or similar) and pipeline orchestration (Airflow, Dagster, or similar)Understanding of ML-specific data concerns: train/test leakage, label noise, distribution shift Rigor in documentation and reproducibility Why You'll Love Working Here Innovative Environment: Join a team at the forefront of cybersecurity innovation. At OPSWAT, you'll have the opportunity to work with cutting-edge technologies and contribute to solutions that shape the future of cybersecurity. Collaborative Culture: We foster a culture of collaboration, where every team member's input is valued. You'll have the chance to work alongside talented individuals who are passionate about cybersecurity and dedicated to making a difference. Professional Growth: At OPSWAT, we prioritize the growth and development of our team members. You'll have access to ongoing training and development opportunities to enhance your skills and advance your career in cybersecurity. Impactful Work: Join a mission-driven company that is committed to securing the digital world. Your work at OPSWAT will have a meaningful impact on organizations worldwide, protecting critical data and assets from evolving cyber threats. Fun and Dynamic Atmosphere: We believe in fostering a fun and dynamic work environment. From team-building activities to social events, you'll have plenty of opportunities to connect with your colleagues and enjoy the journey together. OPSWAT is an equal opportunity employer. We celebrate diversity and are committed to providing an environment where equal employment opportunities are extended to all employees and applicants, free of discrimination and harassment of any type. All employment decisions are based on individual qualifications, job requirements, and business needs without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other category protected by federal, state, or local laws. Recruiting Agencies: we do not accept unsolicited resumes from third party agencies for any of our open positions. To submit resumes for our jobs, there must be a recruiting contract approved by our legal team and endorsed by both parties. We are currently not accepting additional 3 rd party agencies at this time.",,https://www.linkedin.com/company/opswat,OPSWAT,https://static.opswat.com/assets/images/logo-white-opswat.svg,Computer and Network Security,2002,Privately Held,https://www.opswat.com,"Tampa, Florida","OPSWAT protects critical infrastructure. Our goal is to eliminate malware and zero-day attacks. We believe that every file and every device pose a threat. Threats must be addressed at all locations at all times—at entry, at exit, and at rest. Our products focus on threat prevention and process creation for secure data transfer and safe device access. The result is productive systems that minimize risk of compromise. That’s why 98% of U.S. nuclear power facilities trust OPSWAT for cybersecurity and compliance.
-
-OPSWAT. Trust no file. Trust no device.
-
-www.opswat.com 
-
-Visit us on Twitter, Facebook, Instagram, and YouTube.
-
-http://www.twitter.com/opswat
-http://www.facebook.com/opswat
-https://www.instagram.com/opswat
-https://www.youtube.com/user/opswat1",https://hu.linkedin.com/jobs/view/data-engineer-at-opswat-4459666274,2027-03-14,"13 120 000,00 Ft
- -
- 19 680 000,00 Ft"
-Store Manager,Full-time,Bachelor's Degree,3 - 5 Years,"Budapest, Hungary",Kiskereskedelmi ruházati és divatcikkek,2026-12-08,2027-03-14,"About Us: LC Waikiki Retail Company is a leading fashion retail company with a turnoverof $ 3 billion. LC Waikiki’s journey started in France in 1988, continuing after 1997 as a Turkish brand under the umbrella of LC Waikiki Mağazacılık Hizmetleri Ticaret A.Ş. Today LC Waikiki trades in around 1300 stores in 58 countries, with thecompany’s philosophy that “Everyone Deserves to Dress Well” enablingpeople to enjoy accessible fashion through quality products at affordableprices. There are nearly 3000 people working at LC Waikiki’s corporate office, morethan 53, 000 people in Turkey and abroad. LC Waikiki aims to be one of the 3 most successful ready-made clothingbrands in Europe by 2030. At LC Waikiki, our values being virtuous, achieving together, extensiveexpertise, being customer-oriented, challenging the difficulties. So, if you ready to dynamism and want to grow with challenges, come andjoin us! We Crown Our Successes with Awards We ranked 1 st in “Young People’s Most Desired Retail Company to Work at” bythe Youthall Youth Awards 2021. 1 st in “The Biggest Retail Companies According to Square Meter Abroad”We ranked 1 st in Women Employee Friendly & Women Manager Friendly Companies in Capital Women Friendly Companies Survey 2020. We received The Most Reputable Brand of the Year – Turkey Award by The One Awards in 2020. As LC Waikiki, we are committed to considering our environmental and social impacts throughout our value chain and to developing and maintaining an ethical, responsible, and sustainable business model that respects human rights. Individuals working in this role are expected to consider resource efficiency, the use of sustainable materials, responsible production and purchasing practices, human rights, decent working conditions, and ethical principles, alongside the balance of cost, quality, and speed, in decisions and practices within their areas of responsibility and influence. They are also expected to contribute to the identification, management, and monitoring of relevant sustainability impacts, risks, and opportunities. The Role: Store Manager The ideal candidate will be responsible for sales performance, customer satisfaction, and staff training and development. You will work to foster client loyalty and expand our brand presence. The ideal candidate will spearhead these efforts with a customer-centric attitude. With Us, You Will Be Responsible Providing leadership for the store team, implementing and tracking the LC Waikiki standards for the store and inspiring the team to achieve it Maximizing store productivity and commercial focus and take action to obtain the highest level of profitability of the store Driving performance and growth, through excellent operational and commercial execution Establishing amazing customer service and satisfaction Establishing and maintaining high standards of store layout and visual merchandising in line with the corporate standards Achievement of the given sales targets, productivity/m 2, and bottom-line profit objectives Achievement of the agreed/given Internal Audit Performance Controlling the shrinkage rates and all expenses and improving the conversion rates The Candidate We Are Looking For: Bachelor Degree is a plus Excellent English (written & verbal)Minimum 4 years of retail experience in managerial position Able to demonstrate financial awareness and a commercial oriented The ability to solve problems, organize and plan The ability to work in a multinational/multicultural environment.",http://corporate.lcwaikiki.com/en-US/about-us/jobs,https://tr.linkedin.com/company/lc-waikiki,LC Waikiki,https://media.licdn.com/dms/image/v2/D4D0BAQGLk0MMdiZvxA/company-logo_200_200/company-logo_200_200/0/1737629334745?e=2147483647&v=beta&t=xQwbUym4RI-5Kt6GtoHwJLJjQCtuCzJonDItdByAtFU,Kiskereskedelmi ruházati és divatcikkek,,,http://corporate.lcwaikiki.com/en-US/about-us,,"We have been continuing our journey that we started in France in 1988, as a Turkish brand since 1997 under the structure of “LC Waikiki Mağazacılık Hizmetleri Ticaret A.Ş.”.
-We act with the philosophy of “Everyone deserves to dress well” and we are working to be one of the pioneers of the industry with our stores more than 1200 in 59 countries and 55.000+ employees. We offer our customers the pleasure of accessible fashion by offering quality products at affordable prices.
-We are expanding our international adventure, which we started by taking the first step in Romania in 2009, with the domestic and foreign investments we made, “We aim to be one of the top three most successful fashion retailers in Europe”.",https://hu.linkedin.com/jobs/view/store-manager-at-lc-waikiki-4499134089,2027-03-14,"700 000,00 Ft
- -
- 800 000,00 Ft"
+– We'd be happy to help. Please note that applications submitted via this email address cannot be accepted. To apply for the position, please use the “Apply now” button available in the job posting.",https://jobs.smartrecruiters.com/BoschGroup/744000167224949-senior-medior-fullstack-java-developer?oga=true,,Bosch Group,,Automotive,,,,,"At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: We grow together, we enjoy our work, and we inspire each other. Welcome to Bosch.",https://jobs.smartrecruiters.com/BoschGroup/744000167224949-senior-medior-fullstack-java-developer,,
