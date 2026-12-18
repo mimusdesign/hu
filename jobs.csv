@@ -1037,3 +1037,45 @@ We reserve the right to remove any comments that do not adhere to our guidelines
 For information on Citi’s commitment to privacy, visit on.citi/privacy.",https://hu.linkedin.com/jobs/view/senior-intelligence-analyst-assistant-vice-president-at-citi-4501286776,2027-03-18,"13 120 000,00 Ft
  -
  19 680 000,00 Ft"
+"Python Developer, Budapest",Full-time,,No Experience Required,"Budapest, Hungary",IT Services and IT Consulting,2026-11-11,2027-03-18,"About Phi Partners Phi Partners is a leading global consultancy specialising in capital markets technology. With more than 700 professionals worldwide, we are recognised as one of the largest specialist consultancies dedicated to capital markets technology platforms. For over 20 years, we have supported tier-one financial institutions in delivering complex transformation initiatives, regulatory programmes, and front-to-back platform modernisation projects across global markets. About the Programme Our client is a Tier 1 Global Investment Bank with a large, cross-asset global markets business. Its market data intelligence platform captures real-time and historical market and transaction data across every asset class and region, and underpins front-office analytics, research, back testing, reporting and trading applications. This engagement supports the bank's Systematic Trading programme, a multi-year initiative with two pillars. The first is a signal development framework that lets quants and trading desks build, fit, backtest and deploy trading signals at scale. The second is the next generation of the market data platform, rebuilt to scale on demand, handle market volatility and serve new use cases. Front-office users increasingly want to run their own analytics on raw data, so the platform is moving onto the bank's internal cloud, with object storage, containerised services and a burst-compute framework that scales workloads from one node to hundreds. Python is the backbone of the programme. The Budapest team's focus is the bank's signalling application for algorithmic trading, built mainly in Python, with C++ being introduced for lower-latency components. Phi Partners has an established engineering team in Budapest within the client's global platform organisation and is expanding it for the next phase. This is a build programme, not a maintenance role, with strong sponsorship, a multi-year roadmap and direct exposure to the business. Role and Responsibilities We are looking for Python software engineers to join the Budapest team working on the bank's signalling application for algorithmic trading. This is a hands-on development role: engineers are expected to make independent decisions and take initiative, work alongside global technology teams and speak directly with quants, traders and internal clients. Key responsibilities include:
+• Developing and extending the Python signalling application for algorithmic trading, used across asset classes
+• Turning defined requirements into working, well-tested code, and making independent technical decisions
+• Contributing to lower-latency components as parts of the application are rewritten in C++
+• Working day to day in Linux environments with Bash scripting, and maintaining containerised services (Docker/Podman, Kubernetes) where required
+• Supporting feature engineering and backtesting workflows on large historical market datasets
+• Working alongside the team's KDB+/q specialists and integrating Python with KDB+ data
+• Working directly with quants, traders and business stakeholders to gather requirements, onboard users and support the platform in production
+• Applying engineering standards across testing, code quality, performance and release processes Key Skills Essential Skills:
+• Strong, hands-on Python software engineering
+• Experience processing large data volumes efficiently, for example vectorised computation with numpy, pandas or polars
+• Capital markets exposure, with an understanding of market data, trading workflows and concepts such as backtesting
+• Linux environments and Bash scripting, plus Git and CI/CD tooling
+• A proactive, self-directed approach and the judgement to make, and defend, independent decisions
+• Clear communication and the confidence to work directly with business stakeholders Desirable:
+• C++, particularly for low-latency development, or the willingness to learn it (Java also welcome)
+• Containerisation with Docker or Podman, and some Kubernetes
+• Distributed or parallel compute frameworks such as Ray, Dask or Spark
+• Object storage and columnar formats such as S 3, Parquet and Arrow
+• Awareness of KDB+/q and its capabilities
+• AI agent development, LLM tooling or MCP
+• Messaging technologies such as Solace, Kafka or Aeron Next steps This is an opportunity to join a multi-year platform build at the core of a Tier 1 investment bank's systematic trading programme. If you are a strong Python engineer who enjoys complex problems and wants to grow into low-latency and quantitative trading technology, we would like to hear from you.",http://www.phipartners.com,https://uk.linkedin.com/company/phi-partners,Phi Partners,https://media.licdn.com/dms/image/v2/D560BAQExH5qGkRrlYA/company-logo_200_200/company-logo_200_200/0/1682509084683/phi_partners_logo?e=2147483647&v=beta&t=K_DB018z7_IElHxeTugimhLOctwpQZE63MOq50mp9MM,IT Services and IT Consulting,2004,Privately Held,http://www.phipartners.com/,London,"Phi Partners is a capital markets consulting firm specialised in quantitative and technology services. For over 20 years, we’ve helped global banks, asset managers and other financial institutions solve complex problems in trading and risk, whether they chose to build or to buy their solutions.
+
+We operate at the intersection of finance and technology, with capabilities spanning:
+
+𝗤𝘂𝗮𝗻𝘁𝗶𝘁𝗮𝘁𝗶𝘃𝗲 𝗦𝗲𝗿𝘃𝗶𝗰𝗲𝘀 – Advanced modelling, validation and integration from front office and risk quants.
+
+𝗙𝗿𝗼𝗻𝘁 𝗢𝗳𝗳𝗶𝗰𝗲 & 𝗥𝗶𝘀𝗸 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆 – Modern engineering across pricing and risk architectures, data, integration and cloud. Cross-asset expertise across front office, market risk and credit risk platforms. 
+
+𝗩𝗲𝗻𝗱𝗼𝗿 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺 𝗘𝘅𝗽𝗲𝗿𝘁𝗶𝘀𝗲 – Comprehensive services for Summit, Sophis & Fusion Invest, Murex, Moody’s Analytics: Implementation, Integration, Upgrades, Testing, and comprehensive Application Managed Services with the best specialist consultants in the market.
+
+𝗖𝗹𝗼𝘂𝗱 𝗦𝗲𝗿𝘃𝗶𝗰𝗲𝘀 – Cloud transformation, operations and FinOps specifically in capital markets contexts for AWS, Azure and GCP.
+
+We have a global delivery model with regional hubs and nearshore centres-of-excellence aligned to specific local talent. 
+
+From Advisory, to Transformation, to Operation, our services are niche, bespoke, and we never compromise on quality.
+
+Our long-standing client partnerships are built on a reputation for excellence, and a commitment to outcomes not just outputs.
+
+Phi Partners — making the complex simple.",https://hu.linkedin.com/jobs/view/python-developer-budapest-at-phi-partners-4502515266,2027-03-18,"15 500 000,00 Ft
+ -
+ 21 000 000,00 Ft"
